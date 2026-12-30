@@ -1,0 +1,106 @@
+{
+  "title": "నలుగురి కోసం ఒక్కడు",
+  "voice": "te-IN-MohanNeural",
+  "rate": "-8%",
+  "style": "cinematic Telugu film still, photorealistic, dramatic lighting, shallow depth of field, rich color grading, vertical 9:16 composition, no text, no watermark",
+  "characters": {
+    "ARJUN": "Arjun (25, hero): short wavy dark hair, trimmed black beard, small scar on his left cheek, intense brave eyes, dark navy blue collared shirt, black jeans, silver wristwatch",
+    "CHARAN": "Charan (24, chubby, innocent): round friendly face, curly black hair, clean-shaven, kind innocent eyes, green checked shirt, blue jeans, white sneakers",
+    "SURYA": "Surya (25, cheerful): slim, messy curly black hair, light stubble, big cheerful smile, bright yellow t-shirt, dark cargo pants, white sneakers",
+    "KARTHIK": "Karthik (24, handsome): wavy dark hair, short beard and moustache, faint small scar on cheek, maroon collared shirt, khaki cargo pants, black and white sneakers",
+    "BALU": "Balu (26, muscular): broad shoulders, short wavy hair, thick full beard, plain white t-shirt, black pants, wristwatch",
+    "VIKRAM": "Vikram (28, rich and arrogant villain): slicked-back black hair, trimmed beard, black sunglasses, black tailored suit over black shirt, gold belt buckle",
+    "GUARDS": "four tall bodyguards in black t-shirts and black sunglasses, arms crossed",
+    "ALL5": "the five friends together: [ARJUN]; [CHARAN]; [SURYA]; [KARTHIK]; [BALU]"
+  },
+  "parts": [
+    {
+      "n": 1,
+      "endCard": "భాగం 2 కోసం ఫాలో అవ్వండి ➜",
+      "scenes": [
+        ["శ్రీపురం అనే చిన్న ఊరు. ఆ ఊరిలో ఐదుగురు స్నేహితులు ఉండేవారు. వాళ్ళ స్నేహం గురించి ఊరంతా గొప్పగా చెప్పుకునేది. వాళ్ళే అర్జున్, చరణ్, సూర్య, కార్తీక్, బాలు.", "Wide golden-hour shot of a small South Indian village, tiled-roof houses, coconut trees, a dusty road, warm morning light."],
+        ["అర్జున్ ఆ ఐదుగురికీ నాయకుడు. ధైర్యం ఎక్కువ, మాటలు తక్కువ. చిన్నప్పుడు స్నేహితుడిని కాపాడబోయి, చెంపమీద ఒక గాటు పడింది. ఆ గాటే అతని త్యాగానికి గుర్తు.", "Close-up heroic portrait of [ARJUN], serious determined look, scar clearly visible, soft rim light, village background blurred."],
+        ["చరణ్ అమాయకుడు. ఎవరిని చూసినా నమ్మేస్తాడు. కానీ అతని మనసు బంగారం. స్నేహితులకు కష్టం వస్తే అందరికంటే ముందు ఏడ్చేది అతనే.", "Warm close-up portrait of [CHARAN], gentle innocent smile, eyes slightly teary, soft light, village background."],
+        ["సూర్య ఎప్పుడూ నవ్వుతూ ఉంటాడు. అతని జోకులతో ఎంత పెద్ద బాధ అయినా మాయమైపోతుంది. ఈ గ్రూప్ లో ఉత్సాహం అంటే సూర్యనే.", "Bright close-up portrait of [SURYA], laughing joyfully, head tilted back, sunny background."],
+        ["కార్తీక్ చూడటానికి హీరోలా ఉంటాడు. కానీ అతని అసలు అందం అతని విశ్వాసం. స్నేహితుడి కోసం ఎవరితోనైనా ఎదురు నిలబడే ధైర్యం అతనిది.", "Confident close-up portrait of [KARTHIK], steady loyal gaze, arms crossed, golden light."],
+        ["బాలు బలమైన వాడు, కానీ అంతకంటే భావోద్వేగం ఎక్కువ. స్నేహితుల కోసం ఏమైనా చేస్తాడు. వాళ్ళకోసం ఏడుస్తాడు, వాళ్ళకోసం పోరాడతాడు.", "Emotional close-up portrait of [BALU], strong yet soft eyes, a tear forming, warm light."],
+        ["ఈ ఐదుగురూ కలిసి ఊరి చివర ఒక చిన్న గ్యారేజ్ నడుపుతున్నారు. దాని పేరు ఫ్రెండ్స్ గ్యారేజ్. అది వాళ్ళకు కేవలం పని కాదు, వాళ్ళ కల, వాళ్ళ ఇల్లు.", "Wide shot of a small village motorbike garage with a hand-painted sign, [ALL5] standing proudly in front, golden hour."],
+        ["బాలు బండ్లు బాగు చేస్తాడు. సూర్య కస్టమర్లను నవ్విస్తాడు. కార్తీక్ టోయింగ్ వాహనం నడుపుతాడు. చరణ్ లెక్కలు చూస్తాడు. అర్జున్ అందరినీ కలిపి నడిపిస్తాడు.", "Busy garage interior: [BALU] repairing a bike, [SURYA] joking at the counter, [CHARAN] with a ledger, [KARTHIK] by a tow truck, [ARJUN] supervising. Warm bright light."],
+        ["సాయంత్రం అయితే టీ దగ్గర కూర్చుని, నవ్వులు, కబుర్లు. ఈ రోజులు ఎప్పటికీ ఇలాగే ఉండాలని వాళ్ళు మనసులో కోరుకునేవారు.", "Evening, [ALL5] sitting around a tea stall laughing together, glasses of tea, orange sunset sky, cozy mood."],
+        ["కానీ ఒక రోజు, నల్లటి కార్లు ఊరిలోకి వచ్చాయి. అందులోంచి దిగాడు విక్రమ్. నల్ల సూటు, నల్ల కళ్ళద్దాలు, కళ్ళలో అహంకారం.", "Menacing shot: black SUVs stopping on a dusty village road, [VIKRAM] stepping out, [GUARDS] beside him, villagers staring, dramatic low angle."],
+        ["విక్రమ్ పెద్ద వ్యాపారి. ఆ ఊరి చివరి స్థలంలో పెద్ద మాల్ కట్టాలని అతని ప్లాన్. కానీ ఆ స్థలంలోనే ఫ్రెండ్స్ గ్యారేజ్ ఉంది.", "[VIKRAM] standing in front of the small garage, looking at a blueprint of a big shopping mall, cold arrogant expression."],
+        ["విక్రమ్ డబ్బుతో కొనడానికి వచ్చాడు. అర్జున్ ఒక్క మాటలో చెప్పాడు. ఇది అమ్మకానికి కాదు. ఇది మా స్నేహం. ఆ మాటకు విక్రమ్ నవ్వాడు, కానీ ఆ నవ్వులో విషం ఉంది.", "Face-off: [ARJUN] firmly refusing a briefcase of cash held by [VIKRAM], tense eye contact, friends behind Arjun, dramatic lighting."],
+        ["ఆ రాత్రి విక్రమ్ మనిషి ఒకడు చరణ్ దగ్గరికి వచ్చాడు. మీ గ్యారేజ్ కి ప్రభుత్వ సహాయం వస్తుంది, ఇక్కడ సంతకం పెట్టండి అన్నాడు.", "Night, a sly man in a white shirt smiling falsely, pushing papers toward [CHARAN] under a dim garage bulb, ominous shadows."],
+        ["చరణ్ చదవలేదు. అనుమానించలేదు. స్నేహితులకు మంచి జరుగుతుందన్న సంతోషంతో, నవ్వుతూ సంతకం పెట్టేశాడు.", "Close-up of [CHARAN] happily signing a document with a pen, innocent smile, the sly man's cold eyes visible behind."],
+        ["మరునాడు విక్రమ్ మళ్ళీ వచ్చాడు. చేతిలో అదే కాగితం. అది సహాయం కాదు, నలభై లక్షల అప్పు పత్రం. ముప్పై రోజుల్లో కట్టకపోతే గ్యారేజ్ నాదే అన్నాడు.", "[VIKRAM] holding up the signed paper, smirking, in front of the garage, [GUARDS] behind him, [ALL5] shocked."],
+        ["చరణ్ కుప్పకూలిపోయాడు. నా వల్లే అంతా పోయిందని ఏడ్చాడు. అర్జున్ అతని భుజం పట్టుకున్నాడు. నువ్వు ఒంటరివి కావు రా, మనం ఐదుగురం అన్నాడు. కానీ ముప్పై రోజులు… ఎలా?", "[CHARAN] kneeling and crying, [ARJUN] holding his shoulder with a determined look, the other friends worried, blue evening light."]
+      ]
+    },
+    {
+      "n": 2,
+      "endCard": "భాగం 3 కోసం ఫాలో అవ్వండి ➜",
+      "recap": {"text": "ఇప్పటివరకు. విక్రమ్ మోసం చేసి, చరణ్ చేత సంతకం పెట్టించాడు. ముప్పై రోజుల్లో నలభై లక్షలు కట్టాలి.", "lines": ["విక్రమ్ మోసం", "40 లక్షల అప్పు", "30 రోజుల గడువు"]},
+      "scenes": [
+        ["ముప్పై రోజుల గడువు మొదలైంది. ఆ రాత్రి ఐదుగురూ గ్యారేజ్ లో కూర్చున్నారు. ఎవరూ మాట్లాడలేదు. గడియారం టిక్ టిక్ అని మాత్రం వినిపిస్తోంది.", "Night inside the garage, [ALL5] sitting silently with heavy faces, a wall clock above them, a single bulb, moody blue-orange light."],
+        ["సూర్య వాతావరణం మార్చడానికి ఒక జోక్ వేశాడు. కానీ మొదటిసారి, అతని జోక్ కి ఎవరూ నవ్వలేదు. అతనే నవ్వు ఆపి, తల దించుకున్నాడు.", "[SURYA] mid-joke with a fading smile, lowering his head, the others silent behind him, soft dim light."],
+        ["కార్తీక్ కోపంతో లేచాడు. ఆ విక్రమ్ ని వదలను అన్నాడు. అర్జున్ ఆపాడు. కోపంతో గెలవలేం కార్తీక్, తెలివితో గెలవాలి అన్నాడు.", "[KARTHIK] furious, standing up with clenched fists, [ARJUN] calmly holding his chest to stop him, tense indoor light."],
+        ["మరునాడు బాలు తన ప్రాణంలాంటి బండిని అమ్మేశాడు. వచ్చిన డబ్బును అర్జున్ చేతిలో పెట్టాడు. స్నేహం కంటే నా బండి ఎక్కువ కాదు రా అన్నాడు.", "[BALU] handing a bundle of cash to [ARJUN] with a sad smile, his beloved motorbike being wheeled away by a buyer in the background."],
+        ["సూర్య రాత్రిళ్ళు పార్ట్ టైమ్ పని మొదలుపెట్టాడు. పగలు గ్యారేజ్, రాత్రి డెలివరీ. అలసిపోయినా, ముఖంలో నవ్వు మాత్రం తగ్గలేదు.", "[SURYA] riding a scooter with a delivery bag at night through glowing streets, tired but still smiling."],
+        ["కార్తీక్ తన బంగారు గొలుసు అమ్మాడు, అంతే కాదు, రోజంతా బరువులు మోసే పని కూడా చేశాడు. చెమటతో తడిసిపోయినా వెనక్కి తగ్గలేదు.", "[KARTHIK] carrying heavy sacks at a market, sweat on his face, determined eyes, harsh midday sunlight."],
+        ["చరణ్ మాత్రం లోపల కుమిలిపోతున్నాడు. నా వల్లే ఇదంతా అని ప్రతి క్షణం అనుకుంటున్నాడు. తన చిన్న పొదుపు డబ్బులన్నీ తెచ్చి టేబుల్ మీద పెట్టాడు.", "[CHARAN] emptying a small piggy bank and coins onto a table, tears in his eyes, soft sad light."],
+        ["అందరి డబ్బూ కలిపి అర్జున్ లెక్క వేశాడు. ఇరవై రోజులు గడిచాయి. చేతిలో ఉన్నది కేవలం ఐదు లక్షలు. పది రోజులే మిగిలాయి.", "Close-up of [ARJUN] counting cash notes beside a calendar with crossed-out days, worried expression, lamp light at night."],
+        ["గడువు దగ్గర పడుతోందని విక్రమ్ కి తెలుసు. అతను గ్యారేజ్ కి వచ్చి, చేతిలో చెక్కు ఊపుతూ, మీ స్నేహం విలువ నలభై లక్షలా లేదా సున్నానా చూద్దాం అని నవ్వాడు.", "[VIKRAM] mocking, waving a cheque, standing at the garage entrance with [GUARDS], friends facing him, tense dusk light."],
+        ["ఆ మాటకు బాలు రక్తం మరిగింది. విక్రమ్ మీదకు దూకాడు. కానీ క్షణంలో బాడీగార్డ్స్ అతన్ని చుట్టుముట్టారు. బాలు నేలమీద పడ్డాడు.", "Action shot: [BALU] lunging forward, bodyguards in black grabbing and overpowering him, dust in the air, dramatic motion."],
+        ["మిగిలిన నలుగురూ పరుగెత్తారు. రక్తంతో ఉన్న బాలును అర్జున్ ఒళ్ళో పెట్టుకున్నాడు. అతని కళ్ళలో ఇప్పటివరకు ఎవరూ చూడని నిప్పు కనిపించింది.", "[ARJUN] cradling injured [BALU] on the ground, fire of anger in Arjun's eyes, other friends rushing in, cinematic dramatic light."],
+        ["ఆ రాత్రి ఆసుపత్రి వరండాలో అందరూ కూర్చున్నారు. చరణ్ ఏడుస్తూనే ఉన్నాడు. సూర్య మొదటిసారి మౌనంగా ఉన్నాడు. కార్తీక్ గోడకు తల ఆనించాడు.", "Hospital corridor at night, [CHARAN] crying, [SURYA] silent, [KARTHIK] leaning his head on the wall, cold green fluorescent light."],
+        ["బాలుకి స్పృహ వచ్చింది. అర్జున్ చేయి పట్టుకుని, ఏదైనా చెయ్యి రా, కానీ మన గ్యారేజ్ ని వదలకు అన్నాడు. అర్జున్ తల ఊపాడు, కానీ మనసులో ఒక నిర్ణయం తీసుకున్నాడు.", "[BALU] in a hospital bed with a bandaged head, weakly gripping [ARJUN]'s hand, emotional close-up, soft light."],
+        ["అందరూ నిద్రపోయాక, అర్జున్ ఒక చిన్న కాగితం రాశాడు. నేను ఒక పని మీద వెళ్తున్నాను, రేపు వస్తాను. కానీ ఆ మాట నిజం కాదని అతనికి తెలుసు.", "[ARJUN] writing a note by dim light while his four friends sleep on waiting chairs, quiet emotional mood."],
+        ["చినుకులు పడుతున్నాయి. అర్జున్ ఒంటరిగా, నేరుగా విక్రమ్ భవనం వైపు నడుస్తున్నాడు. నలుగురి కోసం ఒక్కడు బయలుదేరాడు.", "[ARJUN] walking alone in the rain at night toward a huge dark mansion with iron gates, silhouette, cinematic wide shot, reflections on wet road."]
+      ]
+    },
+    {
+      "n": 3,
+      "endCard": "భాగం 4 కోసం ఫాలో అవ్వండి ➜",
+      "recap": {"text": "ఇప్పటివరకు. బాలుకి గాయమైంది. అర్జున్ ఒంటరిగా విక్రమ్ దగ్గరికి వెళ్ళాడు. గడువుకి పది రోజులే మిగిలాయి.", "lines": ["బాలుకి గాయం", "అర్జున్ ఒంటరిగా వెళ్ళాడు", "గడువుకి 10 రోజులు"]},
+      "scenes": [
+        ["భవనం గేటు దగ్గర బాడీగార్డ్స్ అర్జున్ ని ఆపారు. కానీ పైనుంచి చూసిన విక్రమ్, అతన్ని లోపలికి రానివ్వండి అన్నాడు. అతని పెదవులపై చిన్న నవ్వు.", "[GUARDS] blocking [ARJUN] at the mansion gate in rain, [VIKRAM] watching from a lit balcony above with a faint smile."],
+        ["విక్రమ్ పెద్ద హాల్ లో కూర్చున్నాడు. డబ్బు తెచ్చావా అని అడిగాడు. అర్జున్ చెప్పాడు, లేదు. కానీ నాతో బేరం మాట్లాడటానికి వచ్చాను.", "[VIKRAM] seated like a king on a grand chair in a luxurious hall, [ARJUN] standing wet before him, face-off, dramatic light."],
+        ["నా స్నేహితుల అప్పు ఇంతటితో ముగించు. దానికి బదులు నువ్వు ఏం చెప్పినా నేను చేస్తాను అన్నాడు అర్జున్. ఆ మాట విని విక్రమ్ కళ్ళు మెరిశాయి.", "Close-up of [ARJUN] speaking with firm resolve, then a close-up of [VIKRAM]'s sunglasses reflecting a cold gleam, split dramatic look."],
+        ["విక్రమ్ కి ఒక రహస్య రింగ్ ఉంది. అక్కడ డబ్బున్నవాళ్ళు పందాలు కాస్తారు. నా ఛాంపియన్ తో నువ్వు పోరాడు. గెలిస్తే అప్పు మాఫీ. ఓడిపోతే ఏమీ మిగలదు అన్నాడు.", "[VIKRAM] pointing to a photo of a huge muscular fighter on a table, smoky room, ominous red light."],
+        ["అర్జున్ ఒక్క షరతు పెట్టాడు. ఈ విషయం నా స్నేహితులకు తెలియకూడదు. విక్రమ్ నవ్వాడు, ఒప్పుకున్నాడు. అతని మనసులో వేరే ప్లాన్ ఉంది.", "[ARJUN] and [VIKRAM] shaking hands over a table, Vikram's sly smirk, Arjun's serious eyes, shadows."],
+        ["తెల్లవారి చరణ్ ఆ కాగితం చదివాడు. రేపు వస్తాను అన్న మాటలో ఏదో తప్పు ఉందని అతనికి అనిపించింది. అర్జున్ ఎక్కడ అని అందరినీ నిద్ర లేపాడు.", "Morning, [CHARAN] reading the note with worried wide eyes, waking the other sleeping friends in the hospital waiting area, soft daylight."],
+        ["సూర్య పదిసార్లు ఫోన్ చేశాడు. స్విచ్ ఆఫ్. కార్తీక్ ఊరంతా వెతికాడు. గ్యారేజ్ లో లేడు, టీ దగ్గర లేడు. అర్జున్ మాయమయ్యాడు.", "[SURYA] anxiously holding a phone to his ear, [KARTHIK] searching the empty tea stall behind him, worried faces, empty street."],
+        ["ఆ మూడు రోజులు అర్జున్ ఒక చీకటి జిమ్ లో సాధన చేశాడు. చేతులకు కట్లు కట్టుకుని, ప్రతి దెబ్బనూ భరించాడు. గుండెల్లో ఒకటే మాట, నా స్నేహితులు.", "[ARJUN] shirtless-ish training in a dark gym, wrapping his hands with tape, punching a heavy bag, sweat, dramatic rim light."],
+        ["అదే సమయంలో బాలు ఆసుపత్రి నుంచి లేచాడు. అర్జున్ కళ్ళలో ఆ రోజు చూసిన నిప్పు గుర్తొచ్చింది. వాడు విక్రమ్ దగ్గరికే వెళ్ళాడు అని ఖచ్చితంగా చెప్పాడు.", "[BALU] getting up from the hospital bed with a bandage, determined eyes, speaking to the others, window light."],
+        ["అప్పుడే కార్తీక్ కి ఒక పోస్టర్ దొరికింది. ఆ రాత్రి రహస్య పోరాటం. ఆ పోస్టర్ లో ఉన్న ముఖం అర్జున్ దే.", "Close-up of [KARTHIK] holding a torn fight poster on a wall featuring a photo of [ARJUN], shocked expression, streetlight."],
+        ["నలుగురు స్నేహితులు చేతులు కలిపారు. అర్జున్ నలుగురి కోసం ఒక్కడు అయితే, మేము ఒక్కడి కోసం నలుగురం అన్నాడు సూర్య. ఈసారి అతని మాట అందరినీ కదిలించింది.", "Four friends [CHARAN], [SURYA], [KARTHIK], [BALU] stacking their hands together in a circle, tearful determined faces, close shot, evening glow."],
+        ["ఆ రాత్రి రహస్య రింగ్ లో జనం కిక్కిరిసి ఉన్నారు. ధనవంతులు పందాలు కాస్తున్నారు. పైన కుర్చీలో కూర్చుని విక్రమ్ గ్లాస్ పట్టుకుని నవ్వుతున్నాడు.", "Underground fighting arena, crowd of rich men betting, spotlight on the ring, [VIKRAM] on a VIP balcony holding a glass, smoky atmosphere."],
+        ["ఛాంపియన్ రింగ్ లోకి వచ్చాడు. పర్వతంలా ఉన్నాడు. జనం అరిచారు. అర్జున్ మౌనంగా తాడు దాటి లోపలికి వెళ్ళాడు. అతని చెంపమీద గాటు లైట్ లో మెరిసింది.", "A huge muscular champion fighter entering the ring, crowd roaring, [ARJUN] stepping calmly through the ropes, scar glinting in the spotlight."],
+        ["పోరాటం మొదలైంది. ఛాంపియన్ దెబ్బ తర్వాత దెబ్బ కొట్టాడు. అర్జున్ పడ్డాడు, లేచాడు. మళ్ళీ పడ్డాడు. ప్రతిసారీ స్నేహితుల ముఖాలు గుర్తు తెచ్చుకుని లేచాడు.", "Intense fight, the champion punching [ARJUN], blood on Arjun's lip, motion blur, crowd in the background, dramatic spotlight."],
+        ["చివరికి ఒక పెద్ద దెబ్బకి అర్జున్ నేలమీద కూలిపోయాడు. రిఫరీ లెక్క పెడుతున్నాడు. ఒకటి, రెండు, మూడు. అదే సమయంలో, తలుపు బద్దలు కొట్టుకుని నలుగురు లోపలికి వచ్చారు.", "[ARJUN] lying on the ring floor, referee counting over him, in the background the arena doors bursting open with four silhouetted friends rushing in, dramatic backlight."]
+      ]
+    },
+    {
+      "n": 4,
+      "endCard": "మీ స్నేహితులను ట్యాగ్ చేయండి ❤",
+      "recap": {"text": "ఇప్పటివరకు. అర్జున్ ఒంటరిగా పోరాడుతున్నాడు. అతని స్నేహితులు నలుగురూ రింగ్ లోకి దూసుకువచ్చారు.", "lines": ["అర్జున్ ఒంటరి పోరాటం", "నలుగురు మిత్రులు వచ్చారు", "లెక్క మూడు"]},
+      "scenes": [
+        ["తలుపు పగిలింది. నలుగురు స్నేహితులు రింగ్ వైపు పరుగెత్తారు. బాడీగార్డ్స్ అడ్డుకున్నారు. బాలు ఒక్కడే ముగ్గురిని పక్కకు నెట్టేశాడు. నా స్నేహితుడిని ముట్టుకోవద్దు అని గర్జించాడు.", "[BALU] roaring and shoving three bodyguards aside as friends run behind him through the arena crowd, dynamic action, dramatic light."],
+        ["కార్తీక్ మెరుపులా దూకాడు. సూర్య కూడా తన జోక్ లతో కాదు, పిడికిలితో సమాధానం చెప్పాడు. ఆ రోజు ఆ హాల్ లో స్నేహం అంటే ఏమిటో అందరికీ తెలిసింది.", "Action: [KARTHIK] leaping to strike a bodyguard while [SURYA] throws a punch, crowd chaos, motion blur."],
+        ["చరణ్ రింగ్ దగ్గరికి చేరి గట్టిగా అరిచాడు. అర్జున్, లేరా! నీవు ఒంటరివి కావు! ఆ అరుపు అర్జున్ చెవిలో గంటలా మోగింది.", "[CHARAN] at the ring edge shouting with all his heart, tears and sweat, hands gripping the ropes, [ARJUN] visible on the floor behind."],
+        ["రిఫరీ ఎనిమిది అనేసరికి, అర్జున్ కళ్ళు తెరిచాడు. నెమ్మదిగా లేచాడు. రక్తం కారుతున్న పెదవులతో నవ్వాడు. ఈసారి అతను ఒంటరివాడు కాదు.", "[ARJUN] slowly rising on one knee, eyes opening with fire, a bloody smile, powerful low-angle shot, spotlight."],
+        ["శక్తి తిరిగి వచ్చింది. అర్జున్ పిడికిలి గాలిని చీల్చింది. ఒకే ఒక్క దెబ్బ. ఛాంపియన్ నేలకూలాడు. హాల్ మొత్తం ఒక్క క్షణం నిశ్శబ్దం అయిపోయింది.", "[ARJUN] landing a final powerful punch on the huge champion who is falling backward, frozen dramatic moment, sweat droplets in the air."],
+        ["తరువాత గర్జన మొదలైంది. నలుగురు స్నేహితులు అర్జున్ ని కౌగిలించుకున్నారు. ఎవరి కళ్ళలో కన్నీళ్లు ఎవరివో తెలియనంతగా అందరూ ఏడ్చారు.", "[ALL5] hugging tightly in the middle of the ring, tears and joyful smiles, crowd cheering around, warm spotlight."],
+        ["కానీ విక్రమ్ లేచాడు. ఈ ఆట నేను పెట్టిన ఆట. నా మాటే చట్టం. ఆ కాగితం మీద సంతకం చరణ్ ది, ఆ అప్పు తీరదు అన్నాడు.", "[VIKRAM] standing angrily on his balcony, pointing down, [GUARDS] beside him, furious face, red light."],
+        ["అప్పుడు చరణ్ ముందుకు వచ్చాడు. తన సంచీలోంచి ఒక పాత ఫైల్ తీశాడు. నేను అమాయకుడిని కావచ్చు, కానీ ప్రతి కాగితాన్ని దాచుకునే అలవాటు నాకుంది అన్నాడు.", "[CHARAN] confidently pulling an old file of papers out of his shoulder bag, strong new expression, spotlight on him."],
+        ["ఆ ఫైల్ లో ఆ రోజు విక్రమ్ మనిషి ఇచ్చిన రసీదు ఉంది. అంతేకాదు, చరణ్ ఫోన్ లో అనుకోకుండా ఆ రోజు సంభాషణ మొత్తం రికార్డ్ అయి ఉంది. ప్రభుత్వ సహాయం అని అబద్ధం చెప్పిన గొంతు.", "Close-up of [CHARAN]'s hands holding a phone showing an audio recording waveform next to a receipt paper, dramatic light."],
+        ["సూర్య ఆ రికార్డింగ్ ని మైక్ లో వినిపించాడు. హాల్ మొత్తం విక్రమ్ మోసాన్ని విన్నది. ధనవంతులందరూ అతని వైపు కోపంగా చూశారు.", "[SURYA] holding the phone up to the ring microphone, the whole crowd of rich men turning to glare at [VIKRAM] on the balcony."],
+        ["విక్రమ్ ముఖం తెల్లబడింది. తప్పించుకోవాలని చూశాడు. కానీ బాడీగార్డ్స్ కూడా కదల్లేదు. ఎందుకంటే డబ్బు కోసం కాదు, ఇప్పుడు ధర్మం వైపు నిలబడాలని వాళ్ళకు అనిపించింది.", "Close-up of a pale, sweating [VIKRAM] with sunglasses slipping, [GUARDS] standing still behind him, no longer protecting him."],
+        ["అదే సమయంలో సైరన్ లు మోగాయి. వచ్చేటప్పుడే కార్తీక్ పోలీసులకు ఫోన్ చేశాడు. విక్రమ్ చేతులకు సంకెళ్లు పడ్డాయి. అహంకారం, సంపద, గర్వం అన్నీ ఒక్క క్షణంలో నేలమట్టం అయ్యాయి.", "Police in khaki uniforms handcuffing [VIKRAM] while he looks down in defeat, red and blue police lights flashing across the arena."],
+        ["కొన్ని రోజుల తర్వాత శ్రీపురం ఊరంతా ఫ్రెండ్స్ గ్యారేజ్ ముందు గుమిగూడింది. అప్పు పత్రం చట్ట ప్రకారం రద్దయింది. కొత్త బోర్డు వెలిగింది.", "Joyful village crowd gathered in front of the garage with a freshly painted sign and flower garlands, [ALL5] smiling in front, bright morning light."],
+        ["అర్జున్ స్నేహితులను చూస్తూ అన్నాడు. నేను నలుగురి కోసం ఒక్కడిని అనుకున్నాను. కానీ నిజానికి మీరు నలుగురూ నా కోసం ఒక్కటయ్యారు. మన స్నేహమే మన బలం.", "Warm close-up of [ARJUN] speaking emotionally with a grateful smile, the four friends blurred behind him, golden light."],
+        ["సాయంత్రం సూర్యాస్తమయం. ఐదుగురు స్నేహితులు భుజం మీద చేయి వేసుకుని నిల్చున్నారు. స్నేహం ఉంటే ఏ విక్రమ్ అయినా ఓడిపోవాల్సిందే. నలుగురి కోసం ఒక్కడు, ఒక్కడి కోసం నలుగురు. సమాప్తం.", "Epic wide sunset shot: [ALL5] standing with arms over each other's shoulders in front of the garage, silhouetted against a glowing orange sky, cinematic."]
+      ]
+    }
+  ]
+}

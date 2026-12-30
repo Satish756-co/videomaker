@@ -1,0 +1,10 @@
+{
+ "N":       {"voice": "te-IN-ShrutiNeural", "rate": "-6%",  "pitch": "+0Hz"},
+ "ARJUN":   {"voice": "te-IN-MohanNeural",  "rate": "-6%",  "pitch": "-6Hz",  "name": "అర్జున్",  "color": "#7fb2ff"},
+ "CHARAN":  {"voice": "te-IN-MohanNeural",  "rate": "+0%",  "pitch": "+14Hz", "name": "చరణ్",    "color": "#6be39a"},
+ "SURYA":   {"voice": "te-IN-MohanNeural",  "rate": "+12%", "pitch": "+8Hz",  "name": "సూర్య",   "color": "#ffd84a"},
+ "KARTHIK": {"voice": "te-IN-MohanNeural",  "rate": "+4%",  "pitch": "+0Hz",  "name": "కార్తీక్", "color": "#ff8fb1"},
+ "BALU":    {"voice": "te-IN-MohanNeural",  "rate": "-10%", "pitch": "-14Hz", "name": "బాలు",    "color": "#ffffff"},
+ "VIKRAM":  {"voice": "te-IN-MohanNeural",  "rate": "-14%", "pitch": "-18Hz", "name": "విక్రమ్",  "color": "#ff4b4b"},
+ "MAN":     {"voice": "te-IN-MohanNeural",  "rate": "+8%",  "pitch": "+20Hz", "name": "విక్రమ్ మనిషి", "color": "#c9c9c9"}
+}
